@@ -58,7 +58,7 @@ const academicWorks = [
      category: "quiz",
         title: "quiz 5",
         description: "My 5th quiz for this subject.",
-        file: "Quiz4 Finals.jpg",
+        file: "quiz5 finals.jpg",
         type: "image",
    },
    
