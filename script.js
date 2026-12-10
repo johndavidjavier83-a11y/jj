@@ -47,7 +47,12 @@ const academicWorks = [
         file: "Quiz3.jpeg.jpg",
         type: "image",
     },
-
+   { 
+     category: "quiz",
+        title: "Quiz 4",
+        description: "My 4th quiz for this subject.",
+        file: "",
+        type: "image",
 
     /* ==============================
        LONG QUIZ
