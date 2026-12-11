@@ -137,10 +137,10 @@ const academicWorks = [
 
     {
         category: "projects",
-        title: "Project Documentation",
-        description: "Project documentation.",
-        file: "files/project1.pdf",
-        type: "pdf"
+        title: "Project 2",
+        description: "My Projects",
+        file: "files/project1.jpg",
+        type: "jpg"
     }
 
 ];
