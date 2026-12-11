@@ -140,7 +140,8 @@ const academicWorks = [
         title: "Project 2",
         description: "My Projects",
         file: "files/project1.jpg",
-        type: "jpg"
+        type: "image"
+           
     }
 
 ];
