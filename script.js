@@ -97,7 +97,7 @@ const academicWorks = [
         category: "finals",
         title: "Final Examination",
         description: "My Final Examination.",
-        file: "files/finals.jpg",
+        file: "FinalsExam.jpg.jpg",
         type: "image"
     },
 
