@@ -131,7 +131,7 @@ const academicWorks = [
         category: "projects",
         title: "Project 1",
         description: "My academic project.",
-        file: "files/project1.jpg",
+        file: "Final_Project.JPG",
         type: "image"
     },
 
